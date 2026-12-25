@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="92" fill="#0f172a"/>
+  <rect x="26" y="26" width="460" height="460" rx="74" fill="#1e293b" stroke="#f5b942" stroke-width="10"/>
+
+  <!-- Sky glow behind storefront -->
+  <rect x="74" y="94" width="364" height="318" rx="18" fill="#60a5fa" stroke="#111118" stroke-width="10"/>
+
+  <!-- Luxury awning stripes -->
+  <path d="M58 106 H454 L472 178 H40 Z" fill="#1f4e3d" stroke="#111118" stroke-width="10" stroke-linejoin="round"/>
+  <g fill="#f5f0e6">
+    <polygon points="122,106 168,106 154,178 102,178"/>
+    <polygon points="232,106 280,106 280,178 232,178"/>
+    <polygon points="344,106 390,106 410,178 358,178"/>
+  </g>
+  <rect x="40" y="170" width="432" height="22" rx="6" fill="#f5b942" stroke="#111118" stroke-width="8"/>
+
+  <!-- Shop window interior -->
+  <rect x="92" y="192" width="328" height="196" fill="#bae6fd" stroke="#111118" stroke-width="10"/>
+  <polygon points="108,198 196,198 108,320" fill="#e0f2fe" opacity="0.85"/>
+
+  <!-- Shatter crack burst lines -->
+  <g stroke="#111118" stroke-width="9" stroke-linecap="round">
+    <line x1="256" y1="292" x2="148" y2="218"/>
+    <line x1="256" y1="292" x2="226" y2="198"/>
+    <line x1="256" y1="292" x2="342" y2="208"/>
+    <line x1="256" y1="292" x2="404" y2="266"/>
+    <line x1="256" y1="292" x2="386" y2="374"/>
+    <line x1="256" y1="292" x2="164" y2="378"/>
+    <line x1="256" y1="292" x2="108" y2="298"/>
+  </g>
+
+  <!-- Central comic starburst -->
+  <polygon points="256,214 278,260 328,246 294,288 334,328 282,320 264,368 238,320 186,332 216,288 180,248 232,262"
+           fill="#fde047" stroke="#111118" stroke-width="10" stroke-linejoin="round"/>
+  <text x="256" y="309" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-weight="900" font-size="62" fill="#111118">VS</text>
+
+  <!-- Gold sidewalk plinth -->
+  <rect x="70" y="388" width="372" height="36" rx="6" fill="#d4b483" stroke="#111118" stroke-width="10"/>
+
+  <!-- Small retro emblem bar -->
+  <rect x="116" y="422" width="280" height="44" rx="10" fill="#e11d48" stroke="#111118" stroke-width="8"/>
+  <text x="256" y="453" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-weight="900" font-size="25" letter-spacing="2" fill="#fff9ec">VETRINE SIM</text>
+</svg>

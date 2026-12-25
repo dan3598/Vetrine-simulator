@@ -1,0 +1,6 @@
+{
+  "name": "Via del Caos — Milano Arcade",
+  "description": "Gioco arcade 2D a scorrimento orizzontale in stile retro satirico ambientato tra le vetrine parodiche di Milano, realizzato in HTML5 Canvas e JavaScript vanilla in un unico file index.html.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
